@@ -1,6 +1,6 @@
 {
-  "name": "ufo2243-steam-mcp",
-  "version": "0.1.0",
+  "name": "@ocean-mcp/steam-mcp",
+  "version": "0.1.1",
   "description": "MCP server for Steam Web API and Steam Store API.",
   "type": "module",
   "main": "dist/index.js",

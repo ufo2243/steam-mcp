@@ -90,7 +90,7 @@ After publishing to npm:
   "mcpServers": {
     "steam": {
       "command": "npx",
-      "args": ["-y", "ufo2243-steam-mcp"],
+      "args": ["-y", "@ocean-mcp/steam-mcp"],
       "env": {
         "STEAM_WEB_API_KEY": "your_key_here",
         "STEAM_DEFAULT_COUNTRY": "us",
